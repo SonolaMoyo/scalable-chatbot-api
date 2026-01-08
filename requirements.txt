@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+openai
+jinja2
+python-multipart
+python-dotenv
